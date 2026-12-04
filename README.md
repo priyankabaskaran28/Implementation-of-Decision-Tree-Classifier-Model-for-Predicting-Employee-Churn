@@ -22,12 +22,12 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
  
 
 ## Program:
-```
-/*
+~~~
 Program to implement the Decision Tree Classifier Model for Predicting Employee Churn.
-Developed by:Nevathitha N
-RegisterNumber: 212224230185
-*/
+Developed by: PRIYANKA B
+RegisterNumber: 212224060197
+~~~
+~~~
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split
@@ -98,11 +98,11 @@ plot_tree(
     filled=True
 )
 plt.show()
-```
+~~~
 
 ## Output:
-<img width="612" height="611" alt="image" src="https://github.com/user-attachments/assets/0daa45df-6f5f-4613-8b14-182cc7e591d3" />
-<img width="1570" height="790" alt="image" src="https://github.com/user-attachments/assets/7949ad87-5e46-4c51-a9c0-1f42fb335a4a" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/0daa45df-6f5f-4613-8b14-182cc7e591d3" />
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/7949ad87-5e46-4c51-a9c0-1f42fb335a4a" />
 
 
 ## Result:
